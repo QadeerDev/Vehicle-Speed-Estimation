@@ -2,7 +2,7 @@
 
 Real-time vehicle speed estimation using a **pretrained YOLOv8x** model with a custom **Region of Interest (ROI)** polygon. No custom training required runs out of the box on Kaggle with a free GPU.
 
-![ROI Preview](assets/roi_preview.jpg)
+![ROI Preview](assests/roi_preview.jpg)
 
 
 ---
@@ -47,7 +47,7 @@ Real-time vehicle speed estimation using a **pretrained YOLOv8x** model with a c
 | Average Speed | ~41.9 km/h |
 
 ---
-![ROI Preview](assets/speed_report.png)
+![ROI Preview](assests/speed_report.png)
 
 ## 📁 Project Structure
 
